@@ -28,7 +28,7 @@ const computerSelection = getComputerChoice();
 //get the computer choice
 
 function getHumanChoice() {
-  let humanChoice = (prompt("Please enter your 1st choice: ", "ROCK"));
+  let humanChoice = (prompt("Please enter your choice: ", "ROCK"));
   let lowerCaseHumanChoice = humanChoice.toLowerCase();
 	if (lowerCaseHumanChoice===("rock")) {return "Rock"}
   else if (lowerCaseHumanChoice===("paper")) {return "Paper"}
